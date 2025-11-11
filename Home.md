@@ -31,6 +31,12 @@ npm install nodemon --save-dev
 
 (the --save-dev is so that npm knows it should be saved in the dev folder and not used in devolpment.)
 
+## Used technologies
+
+For this project we created a server side renderd webpage. We did this by using Pug (formerly know as Jade for the frontend) and Express js (framework on top of Node.js) for the backend.
+
+To store data we used the document based database MongoDB.
+
 ## Running the app
 
 There are 2 ways **If you do not have nodemon installed run:**
