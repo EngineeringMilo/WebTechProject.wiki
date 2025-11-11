@@ -33,7 +33,9 @@ npm install nodemon --save-dev
 
 ## Used technologies
 
-For this project we created a server side renderd webpage. We did this by using Pug (formerly know as Jade for the frontend) and Express js (framework on top of Node.js) for the backend.
+For this project we created a server side rendered webpage.
+
+We did this by using Pug (formerly know as Jade for the frontend) and Express js (framework on top of Node.js) for the backend.
 
 To store data we used the document based database MongoDB.
 
