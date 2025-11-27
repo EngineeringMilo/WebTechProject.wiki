@@ -16,6 +16,8 @@ This is for people who have made an account and are logged in. When logged in a 
 
 As mentioned before the user can also join events, these events will be displayed in their profile.
 
+A user will have to be a approved by an admin before they can join or make events. This is a safety measure to counter people with bad intentions on the site.
+
 ## Admin
 
 This a special role given by the creator of the site. These accounts are able to view all the users (so not other admins) in the database. They are able to modify users, their events and can delete them too (this will delete all their created events too).
